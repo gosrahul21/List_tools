@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Scraper</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Social Scraper</h1>
+            <p class="subtitle">Extract & enrich social data</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <div class="input-group">
+                    <label for="keywordInput">Filter Keyword</label>
+                    <input type="text" id="keywordInput" placeholder="e.g., MRR" value="MRR">
+                </div>
+                <div class="actions">
+                    <button id="startBtn" class="btn primary">Start Scraping</button>
+                    <button id="stopBtn" class="btn danger" disabled>Stop</button>
+                </div>
+            </div>
+
+            <div class="status-container">
+                <span id="statusIndicator" class="indicator idle"></span>
+                <span id="statusText">Ready</span>
+            </div>
+
+            <div class="table-container">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Post Link</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data will be injected here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="export-actions">
+                <button id="exportBtn" class="btn secondary">Export to CSV</button>
+            </div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
